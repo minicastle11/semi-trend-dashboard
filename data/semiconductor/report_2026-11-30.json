@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-11-30 04:01:24.341551",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation - The Quantum Insider",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVp6SktNbjY3aEVLSG1aTDJHaXRSbWNFMFZmQm5ENkZXeHZtam90ZVAtd1l3WmdKUDFVMk9FOENPQTlOVEl3c2Nad1VhTExaQjBjdVh4cnJfMmVDOXg4MkVQMFR6R1hOMWtQRUFyZ1BFNzhYYTZWSDNqQWhaSGdfMzZHamdlZnpuSFVlU3EyMDBjNkJDdXNUaW53?oc=5"
+        },
+        {
+            "title": "Semiconductor Excess Profits Mostly Saved, 1% to Consumption - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2M2YUtjblZHLXMyQ1lCb0hXaFhEU0VRUnJmNjM3aTRlSUdQa3d0YXd5cmVGTzJheEpGWE9LdmVqS0Zlam1yOWJoQkpVZ01RVThySFJrSl9KVUZ1WjNuZzlfM0h6WUJYcktUOXRzVzlYZ3dBNnQ2ZEhiSVQza01DVzJxdGo1RUt6a1V2UjFB?oc=5"
+        },
+        {
+            "title": "Sumitomo Electric to Exhibit Proprietary High-Performance Materials for Semiconductor Manufacturing—Crosslinked fluorine resin FEX™, POREFLON™, and Slidea™—at SEMICON Japan 2026 - Sumitomo Electric",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81aElOQkFSZUUtdkpBdS0yRFFpWlNrOFViXzA5OE5IeE9EOFgyMnZHVFlucE0wZmJVLXFBWWFJbUI3TlAteXNod0FwUXl5NGNENjFaMFhXNE9IX1lOTFE?oc=5"
+        },
+        {
+            "title": "South Korea’s semiconductor boom is not a guarantee of long-term prosperity - Tomorrow's Affairs",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc05NcHBTOGJOdzhpejZjaklGdzJqSjRTVHRpZlRPNDd4UkNsNDdpRnhXeW9OUk94T0FCU0stT0pETVczQ3oyYjFGRlhDRHR1c1JneEpQQ0pCcnpHd20tOHhvVE80N00zZGN3RnY4RlpvU1M2eXIyVHdTZUVXTjJodFBueXd3X1ZqaG9xbTFHZFVkWkNrYjF0OXE3RVR4bTJWTk5FUW53?oc=5"
+        },
+        {
+            "title": "U.S. MATCH Act Puts Semiconductor Inspection in Focus - EE Times",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXJ2c24tckhFZmhURmZlNFhvRUROMEdXdVctTEl1MTViOUxOYllYNXFPbHVrUVNDcnp0YjN5NzR4cm1aMDR3UHNJRkpIQ3ZHMzhSMFh4LWJnaDRiaE1fd05MOVF5VDdCZEYzdC1HVTMyTEtWeE5vTF9DeGNDMk05VUpLUEJ6ZnRMLWUwVkM0Wi1vMVFVaWVJ?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Selective spin-caging in diffusive networks",
+            "link": "http://arxiv.org/abs/2611.35842v1"
+        },
+        {
+            "title": "Quantum Refrigeration via Valley-Selective Bright-Dark Excitonic Dynamics",
+            "link": "http://arxiv.org/abs/2611.35797v1"
+        },
+        {
+            "title": "Magnetic-field-induced non-adiabatic spin-relaxation resonances in displaced silicon double quantum dots",
+            "link": "http://arxiv.org/abs/2611.35403v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
