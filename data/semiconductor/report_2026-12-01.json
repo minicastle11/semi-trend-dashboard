@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-01 11:36:05.447760",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Times",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5"
+        },
+        {
+            "title": "Gov. Hochul announces opening of $10 billion semiconductor research initiative in Albany - WRGB",
+            "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPOFh6NzRfTTE5NlV1VUdSb1pLVnUxaHFvY3lmS0dZNlBFQ1hxc1Utci1IdzM0R0N4NnJvMnNEeGFFaDdXRV9oUTg0eG13LVhYdC15cnVjU2dQaDBBWFpHdW9mMldLMjZMb3haVTNXb3ktc0R1aHdReHdpNE9jMlQ0QkVsbTJLVVMxZ09ob0dKbmlybDlBa2hWOEpFcFc4ZEw2MkFRZW1SNkpFaHFrQkZ4eFllNVluQnNIUm9KcUxDZ0lmTG0yMkF6aUNsY0xiRGxyZldtMDM0cnhvLUkzOWRPZFpaTG81RHBVS2s0aXRWcWFkMVAzRTI4Y2NxcGc2TDd2cm5JQzk5d3F0UlhjZmFxS244TXEycWxTYXdBamlxR2U2U3hhU2lRdGxwMVRMMnVzYVpQVmV6MVVMcEZ2WDh1d1BMZkY0T1BfankySGlkRlJGLUtoWl8wS0sySWpHRHljMjFWYVNqRFgzVFNfcy1pWXJhNUpqQ3ZLZml2U2ZFaS1xU1c3RjNycnlUejQ?oc=5"
+        },
+        {
+            "title": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain - digitimes",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVdCTldDUENUSmVxdHpOMlJiTUdaYmNDa01vVkx2SEZUOUk2V1BXeXIxaDZveTdxUTRBcDMyRkd4VGpZdjdHRVhqSll0cHBycUF2YTFnVTVBdkhnbzJRcm9IZk9Ud2hRTC16cWYwMDhlNHEzQ2NhRXZ3YUxWaVlGdlpUVWgwdFU3N21wLWpfOWNFQjRqbkJid1ktTF9GQ2RsN0o2Ny1XZWpOU3JncFZBU3FR?oc=5"
+        },
+        {
+            "title": "Morgan Stanley adjusts investment strategy for the semiconductor sector, replacing NVIDIA with Broadcom as its top pick; a target price of $505 implies over 61% upside potential. - Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVUzY0dkd3NaOUpxdlJ3ck9YbGhQTF93T2J3QV9zYmFqcm1RaWNaOXgzZWEtQ2dtQkdjT1RvV082aVRTOUNERDN4eDBnLVlRR25oZTZ1bWdjTG1ySHkxMks1V0dLekFIR0JMWWlaOFNBaG9odTF4MTR3TjkzeXRGb2NXUE1wQ1hLRVhNZldod2hzV2k1V2xGRWRpYU5hOFpxT1U0MnZianhqOWxVV0tuRVI5dkpjVmJzdzRwWVg0VW1sY0U?oc=5"
+        },
+        {
+            "title": "Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific - EE Times Asia",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONHhXYXdFRUZ1QnJlWEZKbWw0YnFLUEZ4SmNlYk1TNklzbXQxMjlld3B0NC1tWWxUa0Fra1RDT25CX3ppUDRFdlU3cEZ2d1BuT3RqNnUxU0xTaU1UZXhYUk1BbTF4SHZXN0tobmw1RVB0a0NCYXFxNl9OcGJ1bjAxMEVQamFQSXJndlpuU0JVOC1Bb1VXV0pZUm10T0c2WEk3UUZXVWd0djN2MmdZR3Bma0NxVl8xeGQzNUZBalRwb0ZnU0Y0?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Layer-Selective Interlayer Exciton-Polarons in a 2H-MoS$_2$ bilayer",
+            "link": "http://arxiv.org/abs/2611.41021v1"
+        },
+        {
+            "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+            "link": "http://arxiv.org/abs/2611.40634v1"
+        },
+        {
+            "title": "Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP",
+            "link": "http://arxiv.org/abs/2611.40564v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
