@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-02 18:02:37.044160",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Times",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5"
+        },
+        {
+            "title": "Chip Industry Technical Paper Roundup: Dec. 1 - Semiconductor Engineering",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zeGdTMEZobHNkazVuckhTWG96Rzl2aEZ6Y0RKNUFlWk50ZkJBTjNVUjJqXzhMN3ZERXQ2SENiNW5hT1p2Zy1TaWVnMzZBdHhLTVpfT3lCVlRocDdXOXlpRFc2T0c0c0ZUdDNZZUxBZzdJV2U3S3Zzdk1nTE8?oc=5"
+        },
+        {
+            "title": "Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUVjQktXa3Q1cUdkaklDX0ZBbGhPUnAwZFY5ay02VFpGOW9aRllJOHdHVVpsajBWMjFOZmlmWEx1dlJVS3VBaGMtWmhOWk5xN2NlOVAtVVJRMU1XSEtUNFVTc3hlTXROWVRFTU9aMDFiaUQyUnlrT0Vrakl0eEpYb0kxVUU0SXdnZWtzVWkwR1ZFc3ZBNjdOYVhFbVI5Z1l4b1JMNmtSdnU?oc=5"
+        },
+        {
+            "title": "Morgan Stanley adjusts investment strategy for the semiconductor sector, replacing NVIDIA with Broadcom as its top pick; a target price of $505 implies over 61% upside potential. - Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVUzY0dkd3NaOUpxdlJ3ck9YbGhQTF93T2J3QV9zYmFqcm1RaWNaOXgzZWEtQ2dtQkdjT1RvV082aVRTOUNERDN4eDBnLVlRR25oZTZ1bWdjTG1ySHkxMks1V0dLekFIR0JMWWlaOFNBaG9odTF4MTR3TjkzeXRGb2NXUE1wQ1hLRVhNZldod2hzV2k1V2xGRWRpYU5hOFpxT1U0MnZianhqOWxVV0tuRVI5dkpjVmJzdzRwWVg0VW1sY0U?oc=5"
+        },
+        {
+            "title": "SIA Applauds Congressional Passage of Bipartisan Permitting Reform Legislation - Semiconductor Industry Association | SIA",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa1FVVUx5SzZJay1nSmdzVzYyWG5ZNVhIdTN1UFBIR0h4NTJ4TDFiR09vNmFYbU5Ga2s2M1V4U1psZzZ0X3QwOGJ5SDBUUDhualhjZmpEeVgwSHpUcm1JU3cwaTJsUmVGTVE2QnZzLURQcDg5V0ZUbEdiMnY0Uk5BV1VqVXlkLW5ESzB3RklYLTlwVDZxR09tWWs1MVpHUzlMS01vT3NscHJFMDJjbkU0?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+            "link": "http://arxiv.org/abs/2612.02384v1"
+        },
+        {
+            "title": "Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films",
+            "link": "http://arxiv.org/abs/2612.02024v1"
+        },
+        {
+            "title": "Self-consistent calculation of exciton binding energy and radiative decay time in CdSe/ZnTe type-II core/shell quantum dots",
+            "link": "http://arxiv.org/abs/2612.01754v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
