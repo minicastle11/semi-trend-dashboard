@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-04 11:28:25.127734",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "Massive industrial project planned near Micron, with semiconductor manufacturing, more - BoiseDev",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82dkl5RW93dGxLWTYtRlA4YUJ1MXpDV2dSbnY3ZWw3VzVsSHFERkVoUVF6WVk1UTNaZXprMzc0Z1kxbzRBT2lXeWR5REkwZXVmZldpMERhOVN1cy1VUmtWcVdJYkNJcUhBaW9LSjU3bw?oc=5"
+        },
+        {
+            "title": "Chip industry paying the price as Nvidia fallout mounts - Politico",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2c1d2h2b05pbG9fMW8za2hxQ2tCa29hdnhoV3NucGNqQzVuWVpBMFpubkMtMDMzTm9KbDBtRl9wVVNwODh6TFVOOFc4RmdjU2NvX2dZb25lRXlOWHlLWDM3ZnhBSjJTUmF1UzY1aXQ1RlhSNzE1aFBRRHZlSkRldmFMVkQ3dXdCRzVnUE1qdFM3MjJoYm9wd1RXU1NYTGUzMUltUmtsb2FaZERJaXJSNA?oc=5"
+        },
+        {
+            "title": "Top Semiconductor ETFs to Buy Before 2026 Ends - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZUp4SE5Jd0lXZVYzaWg4ZHhJajljWUNyTXc2a1Q4OFBCNk4xR1hCeWluM1FpbEt1YklxVkNlV1dRRVU4TU1EakxaSzRBSW9sYmw1OG43Q1RZVDJmLWpMa2syLVBGOEd4bkhDV0hPNXZnUkIyTldIbjdRNEFjell1bnpuOXlfWTJRMlpzYU1nUnBfbjR3bTR0eXd4MHo?oc=5"
+        },
+        {
+            "title": "Singapore is now a key player in the global chip industry. What’s next for the sector? - The Straits Times",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ0RuLWphQ0lnaS1pRTFjbWZkS0cyQTNaUTR4Q1h5WlYwb19TWlplb280OHU2UE5RRWNSeXlFSXRSclFMaWZ5eW5LcWlYSmJqUDhoZjhicGVESXpNNXlVWU84TkFqbkV2dEhTTEJDOXVsdFZoMXNya1N1LXB3WVp0MWhRbUZFQ25ncU5XNEh6Q1MtUzhuQ0E?oc=5"
+        },
+        {
+            "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjFvVUotNHB1LV9SWkdNbnV3UWdhOXUtNG41bTZlc1U3SElwcVNYZFFhbFpTVUh4aVJOYVZiVVoxSV9RZ3hfOTV3LTJEcE51Uzc4QWk3OWZRbFV6TU5jQVAyT1RoZlJocUZQMTVLZU0zOS1icV9uZUxPS2FaNlFwSkRsZ1g0YXphUjh5TXZQeUE0bzN2eHZTNVhFQkpON1drbkJhb196d2kyNEtEUDlUQnBsX2c?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Polaritonic Metasurfaces From Two-Dimensional Semiconductors",
+            "link": "http://arxiv.org/abs/2612.05972v1"
+        },
+        {
+            "title": "Imaging uphill intervalley exciton scattering in monolayer MoSe2",
+            "link": "http://arxiv.org/abs/2612.05920v1"
+        },
+        {
+            "title": "Dimensional and compositional control of coherent transport in direct-bandgap GeSn",
+            "link": "http://arxiv.org/abs/2612.05900v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
