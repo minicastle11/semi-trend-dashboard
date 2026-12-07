@@ -1,0 +1,46 @@
+{
+    "last_updated": "2026-12-07 04:05:52.043926",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [],
+    "paper_sources": [
+        {
+            "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+            "link": "http://arxiv.org/abs/2612.07979v1"
+        },
+        {
+            "title": "Symmetry-based $k\\cdot p$ theory of Rashba spin splitting and its field tunability in monolayer BiTeI",
+            "link": "http://arxiv.org/abs/2612.07800v1"
+        },
+        {
+            "title": "Reconfigurable Beam-Steering Antenna Enabled by a Plasma Metasurface",
+            "link": "http://arxiv.org/abs/2612.07789v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
