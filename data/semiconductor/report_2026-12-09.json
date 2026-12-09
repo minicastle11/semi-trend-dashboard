@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-09 07:32:21.734197",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead - BBC",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRUsxV1doV1R2VldMemtDa0NsaUcwR1VHMVBJVzBPcUl0SURyOGRMLXNIR0doZjZuQWhVdzR2X1kwWmkyYlRfR085X1pobmxZU3N0d3FBdV9UTms?oc=5"
+        },
+        {
+            "title": "Brazos County residents have their say on proposed semiconductor manufacturing facility during town hall - kcentv.com",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzVnamRHd2dGLVlvcGpwSV9Zd1ZxbVhJdV9qUHd4QjFaX2pac194dEtHMk9OU1Yzb05HbzhhOGFJeWxQS2JYQ2R3OUVqRTdfeE1VaVp5LXNNMXAyb3RBZW1OeEUtRzZlaU51VjRtUE41UVRfN2VXTkhpUnlxZ0FWRGtrcWZQOVRNcUhFRVlNN24xTTF0M3VGS0VLMzJiSHRyM2JGbnhKTkhqSERDSVJkcUVVaHEwbVdYY25WcGJRcVVOYkNILXcwRWlPWi1yZVFSbkE?oc=5"
+        },
+        {
+            "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia) - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdktjNVM0UmNYSnJSMXJnYy11ZUt0TDRUZVRlOFo5T20yejEyTUhQMFpLUnYySG5UbDNqMm1xMURjc1JWSmdGMFlmZ1VQYkQxWWRFTEhZMG9qaFlOTXJzdlU4NmUxaFJreUhFRjcyVGFON2VXc0xrcnAyMlBZT1A4ZkFmQm1XLW5QUE10RUUxNkQ0VU9MdVBLTFFNUzBEY2dOUWc?oc=5"
+        },
+        {
+            "title": "Taylor industrial park lands prominent semiconductor supplier - The Business Journals",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWh3SU1rMmhIYUxaTjBmOV93RGpSa2xEd1ZOTi1wV0w0WHhGbkx6TVZCZGQ2YV82aDJIY00wZmttaU8weG9SME5BMzdjSVhDZ0ZSZk5wNzJJU2VTMHJXTXM5RVZ2TVlsLVBpX3lNWVBtblRUMGIzamJEMm5BVThjYld0WDVBMnhfTkZzZ0xqR3h6cGZIeG9Wd1NYSVVlVEZoSmY3cw?oc=5"
+        },
+        {
+            "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRlhqcUVSRm9wWk50LWc0akN4MXFZUzRHYUMxakNtenNMOGVhc01ib0hzZERBVDlrM1dpVlMyMXBXeUplZ2w0ZUNUX2VwOGJwYkFNMTJ3U0JMSW9JckRGem9fM1U2MjE5dTlWbHpYTzM4Rnk4bGJUeE4zZlJQYk9CQ3psVWxESDlwcWtVUm5kQjdxbmYtVmo0Qko3aUdpdE5QMHh4a0NiYnpQVV9OeFRudUpSVHlVQXRqNWFwdWdETXVFQW8zcDR5MkJDWDNYeVo0b0tONEw0TVo0M0I5SUVhX0drMjZKVEE?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Investigation of Electrical Injection Locking in Semiconductor Frequency Combs to Improve Frequency Stability Performance",
+            "link": "http://arxiv.org/abs/2612.13202v1"
+        },
+        {
+            "title": "Doping-controlled bulk photovoltaic effect in noncentrosymmetric two-dimensional semiconductors",
+            "link": "http://arxiv.org/abs/2612.13149v1"
+        },
+        {
+            "title": "Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms",
+            "link": "http://arxiv.org/abs/2612.13110v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
