@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-10 11:08:54.546658",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead - BBC",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRUsxV1doV1R2VldMemtDa0NsaUcwR1VHMVBJVzBPcUl0SURyOGRMLXNIR0doZjZuQWhVdzR2X1kwWmkyYlRfR085X1pobmxZU3N0d3FBdV9UTms?oc=5"
+        },
+        {
+            "title": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall - KBTX News 3",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VXVFRjMnE2cTRHWkFpQ1R3LWJ0b1duM1YyZ2tsakZvSXhOVXVIYkhFSHQ0LXJGcDQtdVJ2LXZxb0xwZ1F2VFh2Z2tOOURqN3FGd2Jva2VwMlA0SkJwRUJkWTVKVjluOXV0a0JKcUJQV3JhZlVTZGoyMjVyTVpxZ2YyT3dpNmhNMU96NS1Tc3JmVGNNRkhNMVljbkdtS1JxUGVLeTcxNnJpcXFxSFBOTG5kWktXeHc?oc=5"
+        },
+        {
+            "title": "Scientists crack scalable approach to build semiconductor films - Interesting Engineering",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcFRNSzE0aDZRc1EwZ1ZiMUhWMTJIUDVZNlJndVNTWkxhal9uekt5Vm9iclctY0pEcU1WakhnZW1PalQ0UkhUdDEwS2o0ZFVTeTByS0d1OHoyLWtzaGVBWUNwMlEwSmE2T3NuekpUS3N6c3p3cU5yaGhXakxVX204VU9yb0dGeUs5YllSanB5YjE0WEx4ekloeThzWnJlNVFmRVpZWml3?oc=5"
+        },
+        {
+            "title": "Making 3D nanostack transistors the future of chip scaling - IBM Research",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaklxV0p4dkhZM2ZMT2dGZElnYVdLZTBidUdQR01haUJOeUcwaTRkVzIybWdvNUZ2QTRRc3lyYTR6TEh0TnhBcmJ6VExEM0huOVcwdmVlZllpem1VU1lTVTFYVzBpVENWX1JZTkNHR2hYRGpVWGQ2RjAwZlZ3elJjWFBhR2QzZDBTZXNfNGoxdlEzVDg?oc=5"
+        },
+        {
+            "title": "Brazos County residents have their say on proposed semiconductor manufacturing facility during town hall - kcentv.com",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzVnamRHd2dGLVlvcGpwSV9Zd1ZxbVhJdV9qUHd4QjFaX2pac194dEtHMk9OU1Yzb05HbzhhOGFJeWxQS2JYQ2R3OUVqRTdfeE1VaVp5LXNNMXAyb3RBZW1OeEUtRzZlaU51VjRtUE41UVRfN2VXTkhpUnlxZ0FWRGtrcWZQOVRNcUhFRVlNN24xTTF0M3VGS0VLMzJiSHRyM2JGbnhKTkhqSERDSVJkcUVVaHEwbVdYY25WcGJRcVVOYkNILXcwRWlPWi1yZVFSbkE?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "WKB approximation of the fourth order Schrödinger equation in the oscillatory regime",
+            "link": "http://arxiv.org/abs/2612.15359v1"
+        },
+        {
+            "title": "A Vertically Stacked Semiconductor Spin Qubit Array",
+            "link": "http://arxiv.org/abs/2612.15143v1"
+        },
+        {
+            "title": "Measurement of two and four-photon absorption coefficient of [100] $β$-Ga$_2$O$_3$ at TW/cm$^2$ intensity regime",
+            "link": "http://arxiv.org/abs/2612.14656v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
