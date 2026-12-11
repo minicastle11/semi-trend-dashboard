@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-11 11:57:29.029245",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "Synopsys Announces Next-Generation TCAD Platform to Advance Semiconductor R&D and Manufacturing - Synopsys",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMDV1aFpGZUR2S294cjJHNV9xd0d5NFJJTXFLamdvcGZXYm5nN2prMWVEdmlnSVQxLV82akpqX3d0YmtSQlpZU0wzYkkyTHhuNEh1TXVGR3hNNEhibkNoektDMGYyZnk4aXpCc0luVVI1QzJ6cHdtVGs4WDZIZmRLS0VGMng0ZktwaUhfanR6cm56RnlLTTdwekZXLU9WajdUbm1LR21WU1d1MkJMaTctR0NQM2s2WGlnSW5UM2lKVlQ2SFpZXzU0eWhsWG8?oc=5"
+        },
+        {
+            "title": "ASML Drops Sobering Warning for Semiconductor Investors - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTJmYk96QmRoRlVLaFNWVzJOeXpkVnRQbDBoZlJ3anhKdFhoeHZRMHZNQWJYWXhtUWl0ZlBUNUxzVlhuQ0hoa0NsemtvaER3THNTYWNCVkM3Z0dhcHEwUWtsWjRmUEp0ZkVrV1JMdnlSQXZNMmRtbGh1UVJTZ28zVmhCdEhDdFR4UFRrY1F5NnA0d016a3otaUk0QjNLZ2NXREFKZg?oc=5"
+        },
+        {
+            "title": "Semiconductor industry innovation: GSA Awards Celebration - SiliconANGLE",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2RZVkhPRFhCemNjaUplNEFOUzdiRVdqVzlKU2hMU2NHaVFaNEk5ODlvNHo3RmNpTlE1M2Z4eXNoLWNkSk5tQnNfTW5zMUtsYkZXcTd6WV9PdG5UUXBBUG9zOUg4eUg3bFdtRFR5Nm42ZUgyMW01ZDg2cXFPNUNBeUQzRGVXRHZRRFYxbjNoQ1hJMUkyXzhVNl9RanExN3Azenc?oc=5"
+        },
+        {
+            "title": "GT Voice: As US chip curbs tighten, China offers more choices for the world - Global Times",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNNjBQQlZGUUFOWlBYN05zRHNXa3VlX0lKTkJVbnFIYk1UZkl3S3pramJFS0NTV18tZklSazRWT0FUX0ZSVjN4dUhCSlNuOEZoUEk2Qng1bV94VHZOTWFZLUt3?oc=5"
+        },
+        {
+            "title": "Big Challenges For The Semiconductor Industry In 2027 (NASDAQ:SMH) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWRxcmZnUFJHUWVSd3pCVGVGZi1OaW5LMjBPNlJ6NW5EVmRXVWRMMkRteGlXYk1IRm4ycUpBNWE5WGZLZkxPVXN2ZEJYUUtvU3JRcDd6a3dDcE5hbWltbXZiR2RSZ2FrVnhBbnN4NnBpMzRSaTB6RUtaN0FuZUNsWnN1WGNDQzIzUlFkTGY5M1pGYzRf?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+            "link": "http://arxiv.org/abs/2612.17341v1"
+        },
+        {
+            "title": "Metallic Thermoelectrics: Scattering back to the metal age",
+            "link": "http://arxiv.org/abs/2612.17268v1"
+        },
+        {
+            "title": "What atomistic studies of Amorphous Silicon have taught us about disorder",
+            "link": "http://arxiv.org/abs/2612.16961v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
