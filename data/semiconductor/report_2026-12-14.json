@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-14 10:33:15.060098",
+    "price_history": {
+        "2024-11-01": 30.729,
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.81,
+        "2026-10-01": 28.852
+    },
+    "news_sources": [
+        {
+            "title": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment - Tom's Hardware",
+            "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQYkkwcjZrNVhQRk5mSVhmS2JsRFhHaU82blI1QUxhRnk0N3lmNWlBSVdDWllhUWVBYkdxSVA5cVU4UWlkekR6c2N1SFhTd2JvTHEyQTRSLWxraHR6YXNHa1QwNnF2SzdULU1YV25QM0xINGZuTC1ram1ZTTN5X0QtcGdVU004MWhxckV0VTc4WS0zQUZVVE5JWFQtRWJ3QlZQTWhfNFNUVEs1TTNBeGdSMlVSSkg5bDgtVWN3QklrcXVsdmg5bEFNdTZoUzFvVDJFeGtMbFhmcGI4cWI5d1MyZEJSeDdhdERuNHNCVk40ZThQODZBMlpocmVhck1Yd3ZfY1JaejFoMktYcVRST1dGUVdhbVc3UldXdXhWX1lWVjh2YlAxT05DeDc3QWsxV3ZGRGVyeEtQMkVsU1EwX25oRzJqQTlnMzlOM1VKeGl4R0hwVUQtSGc?oc=5"
+        },
+        {
+            "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOS1mN0dlMUIxaUFZa1RxSFl6NmR1c0NEUHJpRkpqY1laNmFVWGhLaHRKRDRIbVRlekhGdnd1SWd6UFYyTFVlVVpER0FnZjhlVXBRbldRdTBnRjNBcUxYdnRPa1NzS0N2WklGS0FFRWFYRXRmVXpMc0NncTNBeGVmQjFvbFNJdHJkNHNjeVh4bXU1UDFoc1FjLVdwZTk?oc=5"
+        },
+        {
+            "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcFVYV2N6azVleXZRM0E3UU1vMmxZbjJXUHJJNXJneXcyOUdGbzhLMVVONGUwY2Q5ZzVzOGY0dzRrRzFFbnJRUzRqQVBPOFUteENINlBOcmhpdFJxVDhyanptaXJkR3l5S0szeHpBUGRicS1xQTdNYTJ5bC1FVEtReW41Nml1UXdnLXhWZTNZR0lVakMxYVJlTHNzOV9VYTQ5YXhJSmdwcmpHcnJHQmdkT2xURDFqMDR4M0JkY1Z2bDhQb1VIVmRVQTBhUnZudTVDM0duT2tLajd5d183VWNkcg?oc=5"
+        },
+        {
+            "title": "Lattice Semiconductor Receives GSA’s Most Respected Public Company Award - EE Times Asia",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcll1UTRrdmxGbi0tRHlxZWdlZ21WQUlxdWptS3psWGhCMldRU2NtekFVcWZJbUxKV0RPRFNhWWtLbFlhYmZFV1AzTUFPSmFqZWZjbGRJX196Y0FHeVl5OGJON3N4S3g1SW5STmstaHVKX0xxSXVFWFpHU0ZQRU5hb1liYzZMODk1OHVoYmZ1ZVVYR0t4YTVQYzRaUHE?oc=5"
+        },
+        {
+            "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders - EE Times",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3JaNklXTVFNRHkzQ0NoU28xWjNCUHh2ZENPZ2x5ZENLQTJ3dUlXdzhMeFo5NGt5c0RnSUQtTUphNTlwUDRfeUQ2azV5OElvdjNncVItTGt3djk1dVh0cnRSTW9kNGZEWjRxb1Jvckc3Z0VXVkhhZVFPZVJGTXVkMGpXUkZpQXg1b1pXZHU2QzU?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Fully autonomous tuning of a modular spin qubit tile",
+            "link": "http://arxiv.org/abs/2612.18874v1"
+        },
+        {
+            "title": "Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface",
+            "link": "http://arxiv.org/abs/2612.18786v1"
+        },
+        {
+            "title": "Quantitative mapping of light-induced charge redistribution by differential electron holography",
+            "link": "http://arxiv.org/abs/2612.18680v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
