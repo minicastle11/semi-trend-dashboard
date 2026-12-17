@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-17 03:06:03.349237",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
+        },
+        {
+            "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXBMQVA3MlVzT0lqTDlNdV93aWhURHREUmk4TEhhd0k4ZUhnMTVkLWdjek9QLTUyMHA5R2JzQjItdkhpQlNuaDNXRk9FVXlEYlZPNGhEa1ZLTkc0SEFzaWZTTUw2blN4Z09kRTJoX0ljMTRhWlRaVDBhNVNBN01aZ2U5c0M3UVdLdFBWX0hhQ1FTbDRHYU1JU05ZVHZ2WG8?oc=5"
+        },
+        {
+            "title": "Why one of the world’s biggest chipmakers chose Texas for a $23 billion plant - Dallas News",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdTJEZURHaHhlR0MzODFNbG1hUzRRX3pqaEQ0SWVlV1UyRTM3ZkxpT0NyYVpmVkplVDlPWGtCYnYzdWVodjZiNzFoT0VmdEF3dm9kNllCWG1PWEZqRFZ1R2FQdFBVMGE3VGZ1eUUtVFVmSEpHd0Fxd2N3Ni1wbXJTRUVFUGw2UGo5dWJvdFpCVjFwaEpYZGpwZG42RQ?oc=5"
+        },
+        {
+            "title": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes — rules hit Intel's overseas fabs and TSMC A16 customers - Tom's Hardware",
+            "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQZ19SZ1BUUURyQmYyckZDcDUzNjB0anMyRjhVbTlEZ1QxNW5PV3ZHemRsbjFzcWlVSWhpbFlxQ3E5YjJWd2F2S0t0bDJRdUx1V2ZBeThTdnQyV1VzVDU1OWxZS3JiWXdrcXB5YTdua2N0RjUxckNjSkVuZGl1c3lidllLaUJwdlk1NWNDSHZYVE4tMWdrNFN6dHpxTzhZcE1XZEs2S2lHZjlQNWNJUl91NHZDUHc5ZVc1UGZDR3E0Y3dLYlVBY2lIaTAxZDlCbHAwdFpUcmdaWGd4NlJhYWNfQzJRcGJjOWt4RFdsanFvRGRVMVlIS08zUzR0bTM4WjRsNmRKYUFWWDNxUDZzdG96T2ZMNG1heEt2MUVBdlpQWjBZMFprUTdfZFdpa3g5YzFZT1E?oc=5"
+        },
+        {
+            "title": "Has Japan missed a chance to create a chip industry champion? - Financial Times",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1hyQWFJbDNBY3VXbjRiUXVkTGdtZ281cV9PeU0wZGxUUnlveDRWN0ZnSGdRcEkwOFpVc0VaSlJ5SWwtYi13ZV9xYVdkR3FfY0ZQOXZhbS1sVWlwYTFzUmNJcGFxaExWcEhIUEhxRlFzRFRSTmZKbHNUMlBqUUNsUWtLY08?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Epitaxial heterostructures combining 2D and 3D chalcogenides",
+            "link": "http://arxiv.org/abs/2612.26216v1"
+        },
+        {
+            "title": "Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis",
+            "link": "http://arxiv.org/abs/2612.26161v1"
+        },
+        {
+            "title": "Rabi-beat characterization of minimal Kitaev chains and Su-Schrieffer-Heeger chains toward non-Abelian braiding",
+            "link": "http://arxiv.org/abs/2612.25703v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
