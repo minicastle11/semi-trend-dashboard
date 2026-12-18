@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-18 01:59:35.858172",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
+        },
+        {
+            "title": "Banking giant picks 5 semiconductor stocks to dominate 2027 - Finbold",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1dqakhJTk80aHAyQVNRZ2V3Tm1tNHdQN2NjMVg0RnNBbVZnOXZaejZITzFYejhTUFI3ZzZxT05fSFVfTk1pbWFXbVR4V0thcUVzdmVkM1BQNGRWRVAzS0JVV1pCZWd1eGQ2cFpGR054eGhWTXJDUUhYeHloNDNPRk9oTWFtZVU?oc=5"
+        },
+        {
+            "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXBMQVA3MlVzT0lqTDlNdV93aWhURHREUmk4TEhhd0k4ZUhnMTVkLWdjek9QLTUyMHA5R2JzQjItdkhpQlNuaDNXRk9FVXlEYlZPNGhEa1ZLTkc0SEFzaWZTTUw2blN4Z09kRTJoX0ljMTRhWlRaVDBhNVNBN01aZ2U5c0M3UVdLdFBWX0hhQ1FTbDRHYU1JU05ZVHZ2WG8?oc=5"
+        },
+        {
+            "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration - Wolfspeed investor relations",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR2FESFM3dkJ5U0t5b0ZYNTlObEkzMFNVd2VFbndCWmk1aEV6VUZLbGo1emZ6LTk5ODV2c0RpSHRKOUp5Z3p2UHprWnJkbWRsQmdydzZpV2M3c09qUGxlWXZmQ0ctNTRmQ0FPTkFQOXNmeWFOTjl2UWJITlVTX0FOcjZGa0MwLVhQdWV3SjhTSm5idGRkRjhURWdGbnUwWl9XUUlRb2FRLUc0UUhEd2NKWDlCSWJWS3RWcUZMVVA2ZllGcTlzREZ0X2xEZlk?oc=5"
+        },
+        {
+            "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges - Semiconductor Engineering",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObTBTX2o1VmJMVVNfRHgyYS1SVW9YRDlFeFZCZndGRG5kZ2VwenRIdWJ2bW1TMFdWRHRVN1BOSEFVN2xTZ0s0WlJqcUo4S1duVmoxMjdfWEdyYzEwV2VaZW93VDB0c3pGeXhtTXJPQUtOOXBWT3NOeVFxXy1EMVd1cFMtZlN3bGlHZnE0czF3?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry",
+            "link": "http://arxiv.org/abs/2612.27164v1"
+        },
+        {
+            "title": "Learning Quantum Dot Arrays From Sets of Charge Stability Diagrams",
+            "link": "http://arxiv.org/abs/2612.26880v1"
+        },
+        {
+            "title": "Self-organized soliton crystals in exceptional-point semiconductor lasers",
+            "link": "http://arxiv.org/abs/2612.26723v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
