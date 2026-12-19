@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-19 01:56:52.554355",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQ0ptX0JsQmVDdHlMaUM2WlN3NHNHOGRvZUFIVFFIQjVJNUN3NWNETERURF9CSUVfUEhZdFJjVzdvMENsZzVxa3VvT2Jid180WXJZV1RGY05ZS0dLWGtyYXFEZDJqWnZLSC1NbG55cmRlVnNCNjJSR2htTlRBdw?oc=5"
+        },
+        {
+            "title": "BofA's Vivek Arya: 2027 is going to be a transition year for the semiconductor industry - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcl9lZ1FJLWNBaWtBdGtoMDJXTzZxZHFpMTBCZEhvWFpSZGUtZVprVWpFdkh2d2xGOWJjTEVOenNkSTRqazdfSWl5clZicTRsdzJNa0g3dEo4WlNXTldxVFl3bENYQ2I2ZThkbkFveldFdkR0MGpNUzdlaEtQWUxaZU9xcUhmdHZ0Qk9ZbWM1LVFYNGVuTzdBSTNOOEFnWkREbWoxelo1bDdoakpJcjI3b3d4ZVZIcFNNUkN3Uy1rR1Fsd05DaDFF?oc=5"
+        },
+        {
+            "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration - Wolfspeed investor relations",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR2FESFM3dkJ5U0t5b0ZYNTlObEkzMFNVd2VFbndCWmk1aEV6VUZLbGo1emZ6LTk5ODV2c0RpSHRKOUp5Z3p2UHprWnJkbWRsQmdydzZpV2M3c09qUGxlWXZmQ0ctNTRmQ0FPTkFQOXNmeWFOTjl2UWJITlVTX0FOcjZGa0MwLVhQdWV3SjhTSm5idGRkRjhURWdGbnUwWl9XUUlRb2FRLUc0UUhEd2NKWDlCSWJWS3RWcUZMVVA2ZllGcTlzREZ0X2xEZlk?oc=5"
+        },
+        {
+            "title": "Synopsys Rings the Opening Bell - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IRnhNajVNdjY5QmtYS0dObWNZdXZEeGRKcUpEbjAwaWVRMTVSVmVoenc4SlpYLWVNdmNEUUZ5N3dhWURtQTYxZngtdTBtaDUyQmNvbUxaQkctLU9NX1JQYUlpRnhjbkRZ?oc=5"
+        },
+        {
+            "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges - Semiconductor Engineering",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObTBTX2o1VmJMVVNfRHgyYS1SVW9YRDlFeFZCZndGRG5kZ2VwenRIdWJ2bW1TMFdWRHRVN1BOSEFVN2xTZ0s0WlJqcUo4S1duVmoxMjdfWEdyYzEwV2VaZW93VDB0c3pGeXhtTXJPQUtOOXBWT3NOeVFxXy1EMVd1cFMtZlN3bGlHZnE0czF3?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
+            "link": "http://arxiv.org/abs/2612.29250v1"
+        },
+        {
+            "title": "Electric and magnetic control of proximity coupling in WSe$_2$/CrI$_3$ heterostructures",
+            "link": "http://arxiv.org/abs/2612.29056v1"
+        },
+        {
+            "title": "Sustainable and Resilient Hyperscale AI Data Centers: A Systematic Review and Integrated Multi-Domain Framework",
+            "link": "http://arxiv.org/abs/2612.28933v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
