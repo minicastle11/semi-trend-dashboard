@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-22 03:44:11.443980",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Swiss semiconductor company announced expansion to Dallas - Dallas News",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTURBS2RiRENiaXdXd2RrcTRGd29ySjVIYjJwbTN1cmcwNmRtRTJqejdoSnQyOG5iejJldWxxdm9LbHBqcXlNN2FzbFl2MFg4al90dUZyWlFhd2lyRXhNMkN6RFNONkx2VDYxbzV4clptVU0ycGdoTUk1MHFsU1VIb0lpcm9CZ1QwSlNaWUJyajlzczZqU1VxN1ZMd0MwTmV5MVVlekFudnVRNW8?oc=5"
+        },
+        {
+            "title": "So Long, And Thanks For All The MIPs - Semiconductor Engineering",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwUzdrM1pfOGl0WEhLUTVLU05jenU5RWFQdnFfN3JDU3RHVWZFc2JpSFUzSUI4Q04xTUNESjVraXo0ek9OdUdlaENSUzYxUk8xVjRNNFhnT0ZPN3pHUy1GVHVJZWZpRThkLTBiMjdwWFlCdw?oc=5"
+        },
+        {
+            "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXJsNVRkb3VoSFBrUWptbGc3NWhEa1VjeHFCQlJ1Z29BZWs5RW9sTGp6TFBjNWNfWFJndkNaU0dsQVVxcGVSZUpVd1F5cjlfZXZMOUNSTlEzUEhKOWxaT1lxUm0zb2FHcnlkekhwbVM0T3BSaVh5cjlvSVRWQmdlUGMyakhaMHBNSG1FdG9Zdkh1ZDNSTm1WOFRrQmNPMzZXNTdKalB2QWdCeUE5?oc=5"
+        },
+        {
+            "title": "How TSMC is turning Phoenix into nation's microchip capital - Axios",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5"
+        },
+        {
+            "title": "A Hidden Flaw Could Threaten the Future of Microchips - SciTechDaily",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUmIxMDVpcmN3U2txTWRDRkI0OXMxS2xrZU5VNThVRUd3RXZJNGNEOU0tc3IwRXlIU1R3RFlaZFV1WjQ4UjZMd1RjeDhhSGdpbmRGSVJ3QjNCN0xwLXFjOXhXZXpmQ3JOQnljMjA1UndZM01jalI0QURvTzBrQlU0RzhzRVVuUQ?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transistors",
+            "link": "http://arxiv.org/abs/2612.32468v1"
+        },
+        {
+            "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
+            "link": "http://arxiv.org/abs/2612.32236v1"
+        },
+        {
+            "title": "Systematic band-structure parameterization for the lanthanide-nitride series: Magnetism, spin-orbit coupling, and strain",
+            "link": "http://arxiv.org/abs/2612.31959v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
