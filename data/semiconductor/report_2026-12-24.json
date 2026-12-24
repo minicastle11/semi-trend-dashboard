@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-24 03:03:48.429139",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Finding Türkiye’s niche in chip industry | Daily Sabah - Daily Sabah",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0tLM2ZHWTJ6STJrNTRqRUhqUEJTd0l3cG92UGFYQnM4aUFpek94dGI0OGw4SjByNUtoRVdhRmMtbmxVdTNhWU1pQndqYVJMaFVIcTA2dW9KV3hzSWxUUDJDOXZ4TGVsNmhENWViNmNEVXJieFhzRHJTU2wySkEtVC1tc3J2MUHSAYwBQVVfeXFMUEJ1WGNPT2lWUzlPOG5EU1RIREFvY01pWFloQm1lX0dtd3U3VlFwMXZOMEY4MWFhOGc5NWhncEtkRGw1eGNhX2RzTkpwemhWMDVyODNhZUxXUjR1VGpfTFo0WW0zT09Eelo1UmluLUM3TDMyb19KMThacUVkVF9EMkNhWnl3ejVMMi1zUjc?oc=5"
+        },
+        {
+            "title": "SK Hynix says it will invest $10 billion in AI, semiconductors - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVByMUNwVlpRTlFvZVJpOTJhOU1hSVBCbTVuREJhS2NmOS1zNkp2cEVLeUN3NWFwMmZla3hUR1g3amlyLWdSaDg2UEhQYktIdEV5akFtU3ZPVi1XRzJ3ck1NRjN2YzBDU1lzUDA5WVdoclFDTnhVcEo4bGdQZXdmSGJVcG5PMlJuOVl1emFHa21BNVJGaElva21rbURXZ9IBowFBVV95cUxQakpkbmdvR2drbHVzVTNtVXBvMDFUN000ZDctQ3huUVliclVtRlJ3c3ptamhTQVBhQ0xYMXZkeUhFS2VvU3VVazR4Nk9POTB4LXQzay1LOXdYY0h4T0lUdmdvbC1LcS01QmZXWXBqYWVrX3NGUVFjQ0t2anZEUWctbGh6MnhPSV9jbkdTZ1pSTll0UkJDS0o0aFVvSF9Oc1BiNTV3?oc=5"
+        },
+        {
+            "title": "TSMC buys Brazos County land for $22.6B plant as Texas semiconductor industry gears up - The Business Journals",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVNld0JwazQzSW51TVo2T0lCZFI5LVd3Z1BGdWQ0Y1gwVThYYk15UHhqZVZndXBadG5xVndpa1ljcmtzM3RYbVNBZG05YnB5bEN4a1pNeGs1N3ctbnN1eEtfMWpuWHEyLUtYVlB3UmRuOTJJVmwwSDJwYm5mR085RFJwMHNEUHdxM1JoNWE1MEpGRWkxZHpJMQ?oc=5"
+        },
+        {
+            "title": "Chinese semiconductor body calls for countermeasures against US action - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM?oc=5"
+        },
+        {
+            "title": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation - Semiconductor Industry Association | SIA",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFdZU2poWENIbWctaFFrQWJrUTZEdkFwT0xoMDViMndIeFNTcXgxc1djYXE4OUhJbU92NFdaTGNsWGh2TDZZbmdpTzJlNHByX05hc0ZnOVdaZmJUZ1pVdDNIaWQ5ajZQOUxkWTRWbm9PSGZ5NDZURzU0bmZqRWlhbWVrVklaZ2p2QjNHN3pwelQ1ZW5aeFFOVHNTM3ZzbXU1RUZSdzlrUU1PLXZKbm5CUXpPNGU?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Enhanced Electric-Field Effect on Half-metallicity in Antiferromagnet CrPS4",
+            "link": "http://arxiv.org/abs/2612.38791v1"
+        },
+        {
+            "title": "Junction-free semiconductor photodetector",
+            "link": "http://arxiv.org/abs/2612.38275v1"
+        },
+        {
+            "title": "A field-induced candidate excitonic phase hosting interlayer quantum oscillations in ZrTe5",
+            "link": "http://arxiv.org/abs/2612.38218v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
