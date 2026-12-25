@@ -1,0 +1,59 @@
+{
+    "last_updated": "2026-12-25 02:56:27.136547",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Finding Türkiye’s niche in chip industry | Daily Sabah - Daily Sabah",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0tLM2ZHWTJ6STJrNTRqRUhqUEJTd0l3cG92UGFYQnM4aUFpek94dGI0OGw4SjByNUtoRVdhRmMtbmxVdTNhWU1pQndqYVJMaFVIcTA2dW9KV3hzSWxUUDJDOXZ4TGVsNmhENWViNmNEVXJieFhzRHJTU2wySkEtVC1tc3J2MUHSAYwBQVVfeXFMUEJ1WGNPT2lWUzlPOG5EU1RIREFvY01pWFloQm1lX0dtd3U3VlFwMXZOMEY4MWFhOGc5NWhncEtkRGw1eGNhX2RzTkpwemhWMDVyODNhZUxXUjR1VGpfTFo0WW0zT09Eelo1UmluLUM3TDMyb19KMThacUVkVF9EMkNhWnl3ejVMMi1zUjc?oc=5"
+        },
+        {
+            "title": "SK Hynix says it will invest $10 billion in AI, semiconductors - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVByMUNwVlpRTlFvZVJpOTJhOU1hSVBCbTVuREJhS2NmOS1zNkp2cEVLeUN3NWFwMmZla3hUR1g3amlyLWdSaDg2UEhQYktIdEV5akFtU3ZPVi1XRzJ3ck1NRjN2YzBDU1lzUDA5WVdoclFDTnhVcEo4bGdQZXdmSGJVcG5PMlJuOVl1emFHa21BNVJGaElva21rbURXZ9IBowFBVV95cUxQakpkbmdvR2drbHVzVTNtVXBvMDFUN000ZDctQ3huUVliclVtRlJ3c3ptamhTQVBhQ0xYMXZkeUhFS2VvU3VVazR4Nk9POTB4LXQzay1LOXdYY0h4T0lUdmdvbC1LcS01QmZXWXBqYWVrX3NGUVFjQ0t2anZEUWctbGh6MnhPSV9jbkdTZ1pSTll0UkJDS0o0aFVvSF9Oc1BiNTV3?oc=5"
+        },
+        {
+            "title": "Chinese semiconductor body calls for countermeasures against US action - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM?oc=5"
+        },
+        {
+            "title": "Chinese chip industry backs government action to counter US bill - China Daily",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1QnB0Mk52bklGa01hcDJ6VkRfSERtTjFMSU9jUVZJc19MbncxaWZ6Yjg1Tmc3Tlo4TllTSHdZM2I3SmJ1Unhqd25OZVR3TWVXdERjYkVPUTRaWmVFd185Mnl0VnYxdUlnVXN6YVdmQW9aV2FyQlhQTFVjTmU5Zw?oc=5"
+        },
+        {
+            "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US - South China Morning Post",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHJjXzVONkNyYXM4VmVPTHhqT1ZzNUwxRHVSNU9rdjRSc016UGNZc1lLQ0NlZDd6QUIycVphdXpYUm5zVFdaV19GT3BUNFg4bkMyanpRZGFqcFJWdzlSckhWWVhaWXVfMnRvSGtldHBZRnNHenVaUDVubERXQ2FLVVkzQWdxaURMSWY0RTNMWjBGUnJCVUFSaW1vVUcyZTJwc0NqT2FlelhkT1VLcDJCQ1Nha1FjYXVTRkVyRUM4UHQ3aUd3NGZqTHpR0gHKAUFVX3lxTE10bTh0YVBmbHNPbi1GWk9TNnRjcXJHTWxjV0ZLUkZKOFZxTFlEVVVDOTRhSjRPbk1Gb3l0aS1BTzFtd3BiRFZsR2g4cnlhQVNkdjhFenhWbEQxTWFjWHBRZENEX0xReW5ONERQRl9ZY014ZjR2R2NMcGpZVUlCMF80NUxPRXZkVXZMTUMxazhFR2RQZ2lfdjRVTkd2eUNRaEg5ejZrOWhWeURzUlQ4Zmo1NVcwQU9JRGFJYk5YNzl2Q0N3Qm9mdWRLYVE?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "논문 수집 일시 오류",
+            "link": "#"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
