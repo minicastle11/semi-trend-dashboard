@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-26 02:49:09.743437",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "SK Hynix says it will invest $10 billion in AI, semiconductors - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVByMUNwVlpRTlFvZVJpOTJhOU1hSVBCbTVuREJhS2NmOS1zNkp2cEVLeUN3NWFwMmZla3hUR1g3amlyLWdSaDg2UEhQYktIdEV5akFtU3ZPVi1XRzJ3ck1NRjN2YzBDU1lzUDA5WVdoclFDTnhVcEo4bGdQZXdmSGJVcG5PMlJuOVl1emFHa21BNVJGaElva21rbURXZ9IBowFBVV95cUxQakpkbmdvR2drbHVzVTNtVXBvMDFUN000ZDctQ3huUVliclVtRlJ3c3ptamhTQVBhQ0xYMXZkeUhFS2VvU3VVazR4Nk9POTB4LXQzay1LOXdYY0h4T0lUdmdvbC1LcS01QmZXWXBqYWVrX3NGUVFjQ0t2anZEUWctbGh6MnhPSV9jbkdTZ1pSTll0UkJDS0o0aFVvSF9Oc1BiNTV3?oc=5"
+        },
+        {
+            "title": "TSMC buys Brazos County land for $22.6B plant as Texas semiconductor industry gears up - The Business Journals",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVNld0JwazQzSW51TVo2T0lCZFI5LVd3Z1BGdWQ0Y1gwVThYYk15UHhqZVZndXBadG5xVndpa1ljcmtzM3RYbVNBZG05YnB5bEN4a1pNeGs1N3ctbnN1eEtfMWpuWHEyLUtYVlB3UmRuOTJJVmwwSDJwYm5mR085RFJwMHNEUHdxM1JoNWE1MEpGRWkxZHpJMQ?oc=5"
+        },
+        {
+            "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions - Tom's Hardware",
+            "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQWXZKVTRjU0dLQ3ZpeTJQOXNRTkdtRE1Qd3FUTm5uMWtzbDBPQXprLUV4djVqZ09hOTBXRU83N3VUVDl1WjJNQzU1MGczOVg2WG1vV0M4Wk9ieTFjRUdLT0s1WUs2NDl1Y0laMkVaMWtOb01ZTy1mcW5mYkdKeWRJXzNyQlZLN3AxWkJzZkFSdDZMbldiMXVMUXRtR3YwOVZDU3dpNGZ5QWVJVVBPYS00QklXOU5RR1VnVG94V1BpUUhxNnBfLVVISk8zN2FHZnA3TVBvTGFib2ZodURHNmdqdzAwS2FXamVscVIwZEtNaDJKVk1IVXlHajJzTnVpOENQZWRPX0g3Wi1oYlAzU3MwaHY4VDhwN2xQUy1NbGd2UVhUamhqb3JZa2pGUGlnNnZIRnVUaHRMek1SSkY1azJjYmkwa3RSOGtWUjllWXIwOW16N2tUZHhSNzdFOU1OMlNLelFzTVdMSTVXc1NVWGc?oc=5"
+        },
+        {
+            "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US - South China Morning Post",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHJjXzVONkNyYXM4VmVPTHhqT1ZzNUwxRHVSNU9rdjRSc016UGNZc1lLQ0NlZDd6QUIycVphdXpYUm5zVFdaV19GT3BUNFg4bkMyanpRZGFqcFJWdzlSckhWWVhaWXVfMnRvSGtldHBZRnNHenVaUDVubERXQ2FLVVkzQWdxaURMSWY0RTNMWjBGUnJCVUFSaW1vVUcyZTJwc0NqT2FlelhkT1VLcDJCQ1Nha1FjYXVTRkVyRUM4UHQ3aUd3NGZqTHpR0gHKAUFVX3lxTE10bTh0YVBmbHNPbi1GWk9TNnRjcXJHTWxjV0ZLUkZKOFZxTFlEVVVDOTRhSjRPbk1Gb3l0aS1BTzFtd3BiRFZsR2g4cnlhQVNkdjhFenhWbEQxTWFjWHBRZENEX0xReW5ONERQRl9ZY014ZjR2R2NMcGpZVUlCMF80NUxPRXZkVXZMTUMxazhFR2RQZ2lfdjRVTkd2eUNRaEg5ejZrOWhWeURzUlQ4Zmo1NVcwQU9JRGFJYk5YNzl2Q0N3Qm9mdWRLYVE?oc=5"
+        },
+        {
+            "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design - SiliconANGLE",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUhpcW4xQ0MzUkZ3TC14Q2pVWTJtU3IxdFZxdmp1UF9DUFVaQk5GTWJfRHMyTjh4ckhuVU85VlZxcXJVOU1BbmdGMmZidHRfbC1ORHYwSTNDbEhvY2hqOWF2cWR3NHN3TlNuLXlWZ2cwRWk3cU96NF9JUGhtajVpZkhLT05vWUR0b0ZaVGQ3dGZ6eDNFdkVUaGVnMnFXNExUZkM5ZWtVOEJIeXBhM3JTU2Vza3ZMUGJBQmhYd2NTQkZkSWM?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes",
+            "link": "http://arxiv.org/abs/2612.41289v1"
+        },
+        {
+            "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
+            "link": "http://arxiv.org/abs/2612.41179v1"
+        },
+        {
+            "title": "Pulsed optical gating of a semiconductor quantum dot",
+            "link": "http://arxiv.org/abs/2612.41136v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
