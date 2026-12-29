@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-29 04:35:39.139506",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Cerebras Systems loses 7% amid semiconductor sector pressure (CBRS) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFAxT3pfSHJpM2JGZDdXVUMzNlN1YVA5UW5UdFgtTkNJQ3QyRmtVZ1Y0bWMwdWMtc0M4WDE0RlFxbFpoSzQ1WmFfVEExOWhuVFRsdWNvU0ZKTkF5SzkyaW9Od1Q5YnJZb0t4UEx4YXgxOWd3NUdUalZKSmpzSjlrazVmTWlFdi1wZHpOZmlYMDgxcmVHZWVhMHoyR21NOVRBcUp5STROYWY?oc=5"
+        },
+        {
+            "title": "China’s Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUs0ZVVPbld0aGtnMmxoUGZMU2JNalhkRHpfWjBFb1FBUTFHOW43UlpSUDdGMVhXNnhkaUtWdXZ3Nm4xNDQ3Uzc3b1BUYkFzQ2Fib3FydkM5aUNvelVOVTF6bEloR2JkMTNuYm5wbFpsTGNGd2d4RDVUSXRDN1FWVkJObndSN3IyMHBPT0NwMVVCQXhLeGh3RnpmOVBGZnhycVRJRHNzbkNGYklVQ3F6X05Jcl9wNF93akM5U1pvM1I3QzZ0b0RkTXZ3?oc=5"
+        },
+        {
+            "title": "SK Hynix Begins Mass Production of 7th-Gen HBM4E - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5"
+        },
+        {
+            "title": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance - TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcFdLNE56RHp4dzlNSnROMlhIbnRHRmNvN0Fvbmd1R092R0J4RkRGOFdSbno4d2hsOWRFVjdfNVV1VXNjNzJyaUJhQmsxUmJCNUdPTkZDeWNRUGxRX2VoWTZVSVQxUER2Vm9CVTAtNkVkRjhEckxtQVlhbjR5UUMyb2FLMkhwLVdIU0lVUjktanNnZkJ1TFNGUEhCSVRSMUhOM2ZSeEJEaGFuUEhFQXJPcG9ETnhCQ2lTSGVhU0FvMGpYZ3d3Vlk5bjUyX2hoRm5UajVwel9Ibkg3RmxnczAwVg?oc=5"
+        },
+        {
+            "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US - South China Morning Post",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHJjXzVONkNyYXM4VmVPTHhqT1ZzNUwxRHVSNU9rdjRSc016UGNZc1lLQ0NlZDd6QUIycVphdXpYUm5zVFdaV19GT3BUNFg4bkMyanpRZGFqcFJWdzlSckhWWVhaWXVfMnRvSGtldHBZRnNHenVaUDVubERXQ2FLVVkzQWdxaURMSWY0RTNMWjBGUnJCVUFSaW1vVUcyZTJwc0NqT2FlelhkT1VLcDJCQ1Nha1FjYXVTRkVyRUM4UHQ3aUd3NGZqTHpR0gHKAUFVX3lxTE10bTh0YVBmbHNPbi1GWk9TNnRjcXJHTWxjV0ZLUkZKOFZxTFlEVVVDOTRhSjRPbk1Gb3l0aS1BTzFtd3BiRFZsR2g4cnlhQVNkdjhFenhWbEQxTWFjWHBRZENEX0xReW5ONERQRl9ZY014ZjR2R2NMcGpZVUlCMF80NUxPRXZkVXZMTUMxazhFR2RQZ2lfdjRVTkd2eUNRaEg5ejZrOWhWeURzUlQ4Zmo1NVcwQU9JRGFJYk5YNzl2Q0N3Qm9mdWRLYVE?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Coherent photonic random number generation using the complex electric-field amplitude of a chaotic semiconductor laser",
+            "link": "http://arxiv.org/abs/2612.42893v1"
+        },
+        {
+            "title": "Transfer learning for photonic reservoir computing using a semiconductor laser",
+            "link": "http://arxiv.org/abs/2612.42886v1"
+        },
+        {
+            "title": "Metal-Semiconductor-Metal DUV Photodetectors Based on MOCVD-Grown Rutile GeO$_2$ (111) Films",
+            "link": "http://arxiv.org/abs/2612.42688v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
