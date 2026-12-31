@@ -1,0 +1,67 @@
+{
+    "last_updated": "2026-12-31 03:29:41.743761",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Semiconductor Engineering’s Top Tech Videos - Semiconductor Engineering",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSjQ2Q1ZNcTNzaERHZ3NnUGxzc1F6WS1IVzBYTnJWdFMtUnBqT3VDckIycGFwM0lUZXAyNG9jRktUSE13ZmNqRW1ERnZSdWc2dWJZVVh5MHFhbmRVMWJKM1ZaOVdDdHFmUWtyRV9jVFlrWEdZ?oc=5"
+        },
+        {
+            "title": "4 Semiconductor Stocks Poised for a Blockbuster 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEVFWExGZ2kxU1k3YjFHRkZ1bGNfYWFqdFBJa1RZVklycU1QcS1xRHBDUW11WnlXYWhXY0Q0TU9KRkFEU2xVYjNfTDhqTDhpM3U0S1F3VWlwMURTWDZQRlZ6OTN4bC0tbjJwQjVnQ19mc2tDLW92YUZYa1NxekZUNy1kbGdrRzBhMmZXNlowbXBGSGY0dm56WVg5RzZGWnhiWkFrTA?oc=5"
+        },
+        {
+            "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ2U2MXdjUzUzX25zTEZSWGJpU09ZRHM1dUwwOGJ2QTBpcXRFbWR3cENpTVhLenVzN25td3NFM0ozZWI5UFRxbmZJd0JxQlRWaWh5eDFmWWRnTHVpM1ZKelRkZHdERGN6czh2bFNHY0s0bVo2cGVWUkFiN1pDWWMzdzFJaHlHRUhxUXFLRTNQVnV4Ukw2dkVZY2NvamFLYUhPbjFyUGthdUFVT08tcWJQeXljVkNfU3l0Y0gtbC1ObU41ODVCTW4tZ2xQUV9pOU52WVFHYzhmODB2MERuM21wUElaaWNKY2ZOLVZFaDdyeG0?oc=5"
+        },
+        {
+            "title": "AI fuels a US$109 billion foundry boom, yet TSMC's grip on the industry only tightens - digitimes",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVdpbXozUE9DVXpTZHd6WUJRcEpRdkxQSmJRRFM1OTlCVVpBb0dLSnpncDcxMnMtQmZGUGhfWTVSbkhTMlVhWDk1Q253SFNfc2xya0VUa01yRU9FWXUzMGFPaWhoR25UVUxtUVBvLURFeUtQaEtjdDlZZUFHeFpOanRrc0NyelVySnM4RFZZNzNic2ZJYzQ0ODZFQW5FR3N6?oc=5"
+        },
+        {
+            "title": "Cerebras Systems loses 7% amid semiconductor sector pressure (CBRS) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFAxT3pfSHJpM2JGZDdXVUMzNlN1YVA5UW5UdFgtTkNJQ3QyRmtVZ1Y0bWMwdWMtc0M4WDE0RlFxbFpoSzQ1WmFfVEExOWhuVFRsdWNvU0ZKTkF5SzkyaW9Od1Q5YnJZb0t4UEx4YXgxOWd3NUdUalZKSmpzSjlrazVmTWlFdi1wZHpOZmlYMDgxcmVHZWVhMHoyR21NOVRBcUp5STROYWY?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Longitudinal Plasmon Echoes Link Slow Light and Attenuation in Chiral Edge States",
+            "link": "http://arxiv.org/abs/2612.48253v1"
+        },
+        {
+            "title": "Two-stage spectral stabilization of hybrid-functional spinor Hamiltonians for relaxed moire semiconductors",
+            "link": "http://arxiv.org/abs/2612.47630v1"
+        },
+        {
+            "title": "AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing",
+            "link": "http://arxiv.org/abs/2612.47605v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
