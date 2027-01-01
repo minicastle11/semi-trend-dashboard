@@ -1,0 +1,67 @@
+{
+    "last_updated": "2027-01-01 03:37:02.955871",
+    "price_history": {
+        "2024-12-01": 30.561,
+        "2025-01-01": 30.118,
+        "2025-02-01": 30.132,
+        "2025-03-01": 30.322,
+        "2025-04-01": 30.235,
+        "2025-05-01": 29.982,
+        "2025-06-01": 29.882,
+        "2025-07-01": 29.798,
+        "2025-08-01": 29.392,
+        "2025-09-01": 29.45,
+        "2025-10-01": 29.64,
+        "2025-11-01": 29.646,
+        "2025-12-01": 29.668,
+        "2026-01-01": 29.62,
+        "2026-02-01": 30.138,
+        "2026-03-01": 30.132,
+        "2026-04-01": 30.602,
+        "2026-05-01": 30.217,
+        "2026-06-01": 29.859,
+        "2026-07-01": 29.067,
+        "2026-08-01": 28.569,
+        "2026-09-01": 28.803,
+        "2026-10-01": 28.843,
+        "2026-11-01": 29.868
+    },
+    "news_sources": [
+        {
+            "title": "Semiconductor Engineering’s Top Tech Videos - Semiconductor Engineering",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSjQ2Q1ZNcTNzaERHZ3NnUGxzc1F6WS1IVzBYTnJWdFMtUnBqT3VDckIycGFwM0lUZXAyNG9jRktUSE13ZmNqRW1ERnZSdWc2dWJZVVh5MHFhbmRVMWJKM1ZaOVdDdHFmUWtyRV9jVFlrWEdZ?oc=5"
+        },
+        {
+            "title": "Analog Devices purchases former Hynix semiconductor facility in west Eugene, leaders say - KVAL",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0hpdzh6OGVxS2Y3a05Na3Q3Z3NQZEhIcVVNYjBUQ20ydGtrTWhLWHlZckRKZEdFUmxocVp3ZzRKZEhVTEtYLWRKRnJ6SkFQUTBwU0tjQVJCSzAwRm94dE56ZTMtXzRqWVAyTmo5X0RQRE40aTVWUnRJNDBLeGRXZ05ITjZVdzBZUlFjRkNscFFCYkgwVHY1eERVcnVNbjJtNWFFNTROMnhUalYyLVM3SnpHTEgwUQ?oc=5"
+        },
+        {
+            "title": "Eugene's long shuttered Hynix plant sells to chipmaker - The Register-Guard",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQal9ZZ3BKcDhsUWFxVmVzNUlKOVNOX3VTZWpvWEJmRWI3Vmd2Z1psQ0liazVONWtkaV9DY3FYc2tYMlJucWhRWVU3UENvekMxM095SUhtRGwwbDdsSXFsVll3VUs2OEVzMHBJUG5sMTVaeVZzd0lSX1F4TDYxOElKQ0xiYjJuOHdKa1ZmUG1TZko1eFZTbXdVVkRkaW9FTzdaRU45SkJoY1RaVmE4NzJrNWhuQXVOUTBFUk5pbGFnTzRKZw?oc=5"
+        },
+        {
+            "title": "4 Semiconductor Stocks Poised for a Blockbuster 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEVFWExGZ2kxU1k3YjFHRkZ1bGNfYWFqdFBJa1RZVklycU1QcS1xRHBDUW11WnlXYWhXY0Q0TU9KRkFEU2xVYjNfTDhqTDhpM3U0S1F3VWlwMURTWDZQRlZ6OTN4bC0tbjJwQjVnQ19mc2tDLW92YUZYa1NxekZUNy1kbGdrRzBhMmZXNlowbXBGSGY0dm56WVg5RzZGWnhiWkFrTA?oc=5"
+        },
+        {
+            "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal - Tom's Hardware",
+            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdjc2UGFhYlpaaGktUmlGQXJpN2Z0dlpLLVlVU2FubUJnWDMyQ2dTT0RUSW5SWkZ3c25SQVNxVzlYV3c2cXl4aEJGZ19lOG9iM29YN0VYNkM4NWlzbHNJQzJsRkhfek9EV2pzUkdMUEN5NTQ5QXcxa1ZPaVZFbzh5aDV2emMwV1MwdFY4cE1hb1pRcVg5T25wd0Y4LVVCOWMxcXpwbnZKblZlcmVIN0p2SnJWLXJXYmpmVS1YaGxGdHRuWWt3UDhNLTlsb1lKR1RxdnJBWlZmamRrRnkwOEZIUWdLT2Fpc3ZzcGlpYVpIRWt1R09MMkR1eEVKT085RVkwblJKdm9XdWsxUQ?oc=5"
+        }
+    ],
+    "paper_sources": [
+        {
+            "title": "Strong anharmonic effects of four-phonon scattering on thermal conductivity of 3R-MoS2",
+            "link": "http://arxiv.org/abs/2612.49634v1"
+        },
+        {
+            "title": "Noise, precision, and speed in Schottky barrier mapping by ballistic electron emission microscopy",
+            "link": "http://arxiv.org/abs/2612.49375v1"
+        },
+        {
+            "title": "Surface Engineering of Layered Indium(I) Iodide for Enhanced Ambient Stability and Light Emission",
+            "link": "http://arxiv.org/abs/2612.48315v1"
+        }
+    ],
+    "ai_report_ko": "분석 오류",
+    "ai_report_en": "Analysis Error"
+}
